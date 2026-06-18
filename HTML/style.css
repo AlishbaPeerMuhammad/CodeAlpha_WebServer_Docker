@@ -6,61 +6,180 @@
 
 body {
     font-family: 'Segoe UI', sans-serif;
-    background: #0f0f1a;
+    background: #0a0a0a;
     color: #ffffff;
-    min-height: 100vh;
-    display: flex;
-    align-items: center;
-    justify-content: center;
+    line-height: 1.6;
 }
 
 .container {
-    max-width: 900px;
+    max-width: 1000px;
+    margin: 0 auto;
     padding: 40px 20px;
+}
+
+
+/* Header */
+
+header {
     text-align: center;
+    padding: 60px 0 40px;
+    border-bottom: 1px solid #222;
+    margin-bottom: 50px;
 }
 
 header h1 {
     font-size: 3rem;
-    color: #00c8ff;
+    color: #0099ff;
     margin-bottom: 10px;
+    letter-spacing: 2px;
 }
 
 header .subtitle {
-    font-size: 1.2rem;
-    color: #aaaaaa;
+    color: #888;
+    font-size: 1rem;
+    letter-spacing: 1px;
+}
+
+
+/* About */
+
+.about {
+    background: #111;
+    border-left: 4px solid #0099ff;
+    padding: 25px 30px;
+    border-radius: 8px;
     margin-bottom: 50px;
 }
 
+.about h2 {
+    color: #0099ff;
+    margin-bottom: 12px;
+    font-size: 1.3rem;
+}
+
+.about p {
+    color: #aaa;
+    font-size: 0.95rem;
+}
+
+
+/* Cards */
+
 .cards {
-    display: flex;
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
     gap: 20px;
-    justify-content: center;
-    flex-wrap: wrap;
     margin-bottom: 50px;
 }
 
 .card {
-    background: #1a1a2e;
-    border: 1px solid #00c8ff33;
-    border-radius: 12px;
-    padding: 30px;
-    width: 250px;
+    background: #111;
+    border: 1px solid #222;
+    border-radius: 10px;
+    padding: 25px;
+    transition: border-color 0.3s;
 }
 
-.card h2 {
-    color: #00c8ff;
-    margin-bottom: 15px;
-    font-size: 1.4rem;
+.card:hover {
+    border-color: #0099ff;
+}
+
+.card .icon {
+    font-size: 2rem;
+    font-weight: bold;
+    color: #0099ff;
+    margin-bottom: 12px;
+}
+
+.card h3 {
+    margin-bottom: 10px;
+    font-size: 1rem;
+    color: #fff;
 }
 
 .card p {
-    color: #cccccc;
-    line-height: 1.6;
+    color: #888;
+    font-size: 0.85rem;
 }
 
+
+/* Tech Stack */
+
+.tech {
+    text-align: center;
+    margin-bottom: 50px;
+}
+
+.tech h2 {
+    color: #0099ff;
+    margin-bottom: 20px;
+    font-size: 1.3rem;
+}
+
+.tech-list {
+    display: flex;
+    gap: 12px;
+    justify-content: center;
+    flex-wrap: wrap;
+}
+
+.tech-list span {
+    background: #111;
+    border: 1px solid #0099ff44;
+    color: #0099ff;
+    padding: 8px 20px;
+    border-radius: 20px;
+    font-size: 0.85rem;
+}
+
+
+/* Commands */
+
+.commands {
+    margin-bottom: 50px;
+}
+
+.commands h2 {
+    color: #0099ff;
+    margin-bottom: 20px;
+    font-size: 1.3rem;
+    text-align: center;
+}
+
+.command-list {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+    gap: 15px;
+}
+
+.command {
+    background: #111;
+    border: 1px solid #222;
+    border-radius: 8px;
+    padding: 20px;
+}
+
+.command code {
+    display: block;
+    color: #00ff88;
+    font-size: 0.75rem;
+    margin-bottom: 8px;
+    word-break: break-all;
+}
+
+.command p {
+    color: #888;
+    font-size: 0.8rem;
+}
+
+
+/* Footer */
+
 footer {
-    color: #666666;
-    font-size: 0.9rem;
-    line-height: 1.8;
+    text-align: center;
+    color: #444;
+    font-size: 0.85rem;
+    border-top: 1px solid #222;
+    padding-top: 30px;
+    line-height: 2;
 }

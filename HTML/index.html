@@ -4,36 +4,86 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>NetGuard | Docker Web Server</title>
+    <title>Docker Web Server | CodeAlpha</title>
     <link rel="stylesheet" href="style.css">
 </head>
 
 <body>
     <div class="container">
+
         <header>
-            <h1>NetGuard Web Server</h1>
-            <p class="subtitle">Deployed with Docker and Nginx</p>
+            <h1>Docker Web Server</h1>
+            <p class="subtitle">CodeAlpha DevOps Internship — Task 4</p>
         </header>
 
-        <div class="cards">
+        <section class="about">
+            <h2>About This Project</h2>
+            <p>
+                This is a containerized web server built using Docker and Nginx. The application demonstrates Docker containerization basics, container lifecycle management, and web server deployment best practices as part of the CodeAlpha DevOps Internship.
+            </p>
+        </section>
+
+        <section class="cards">
             <div class="card">
-                <h2>Docker</h2>
-                <p>Application containerized using Docker for consistent deployment across environments.</p>
+                <div class="icon">01</div>
+                <h3>Containerization</h3>
+                <p>Application packaged inside a Docker container for consistent deployment across any environment.</p>
             </div>
             <div class="card">
-                <h2>Nginx</h2>
-                <p>High performance web server serving static content efficiently.</p>
+                <div class="icon">02</div>
+                <h3>Nginx Web Server</h3>
+                <p>High performance Nginx server serving static content efficiently inside the container.</p>
             </div>
             <div class="card">
-                <h2>CI/CD Ready</h2>
-                <p>Container lifecycle managed and monitored following DevOps best practices.</p>
+                <div class="icon">03</div>
+                <h3>Container Lifecycle</h3>
+                <p>Full container management including build, run, stop, start, and health monitoring.</p>
             </div>
-        </div>
+            <div class="card">
+                <div class="icon">04</div>
+                <h3>Health Monitoring</h3>
+                <p>Built-in Docker health checks to monitor container status and ensure smooth execution.</p>
+            </div>
+        </section>
+
+        <section class="tech">
+            <h2>Tech Stack</h2>
+            <div class="tech-list">
+                <span>Docker</span>
+                <span>Nginx</span>
+                <span>Docker Compose</span>
+                <span>HTML</span>
+                <span>CSS</span>
+            </div>
+        </section>
+
+        <section class="commands">
+            <h2>Key Docker Commands Used</h2>
+            <div class="command-list">
+                <div class="command">
+                    <code>docker build -t docker-webserver .</code>
+                    <p>Build the Docker image</p>
+                </div>
+                <div class="command">
+                    <code>docker run -d -p 8080:80 docker-webserver</code>
+                    <p>Run the container</p>
+                </div>
+                <div class="command">
+                    <code>docker ps</code>
+                    <p>Check running containers</p>
+                </div>
+                <div class="command">
+                    <code>docker logs docker-webserver</code>
+                    <p>View container logs</p>
+                </div>
+            </div>
+        </section>
 
         <footer>
-            <p>CodeAlpha DevOps Internship — Task 4</p>
             <p>Developed by Alishba Peer Muhammad</p>
+            <p>CodeAlpha DevOps Internship 2024</p>
         </footer>
+
     </div>
 </body>
 
